@@ -1,0 +1,6 @@
+{
+  "probedAt": "2026-12-09T11:38:18.077Z",
+  "url": "https://plucklive.com/api/mcp",
+  "outcome": "timeout",
+  "error": "AbortError: This operation was aborted"
+}
